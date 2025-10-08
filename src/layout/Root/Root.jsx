@@ -13,7 +13,7 @@ const Root = () => {
             {
                 isLoading && <Loader></Loader>
             }
-            <div className="flex-1 container mx-auto p-4 md:p-6">
+            <div className="">
                 <Outlet></Outlet>
             </div>
             <Footer></Footer>
