@@ -12,7 +12,7 @@ const TrendingApps = () => {
         <div className="my-10 md:my-20">
             <h1 className="text-center text-[2rem] font-bold">Trending Apps</h1>
             <p className="text-center my-3 text-xl text-[#627382]">Explore All Trending Apps on the Market developed by us</p>
-            <div className="my-7 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 p-4">
+            <div className="my-7 grid grid-cols-1 md:grid-cols-2 gap-3 lg:grid-cols-4 p-4">
                 {
                     trendingApps.map(app => <AppCard app={app} key={app.id}></AppCard>)
                 }
