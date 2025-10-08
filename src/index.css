@@ -1,3 +1,11 @@
 @import "tailwindcss";
 @plugin "daisyui";
 
+.primary-color{
+  color: #632EE3;
+}
+
+ul a.active{
+  color: #632EE3;
+  text-decoration: underline;
+}

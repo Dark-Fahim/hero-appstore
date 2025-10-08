@@ -1,0 +1,662 @@
+[
+    {
+        "image": "https://picsum.photos/200/300?random=1",
+        "title": "ChatEase AI",
+        "companyName": "MindWare Labs",
+        "id": 1,
+        "description": "ChatEase AI is your intelligent companion for text generation, translation, and productivity. Designed to help you communicate faster and smarter.",
+        "size": 42,
+        "reviews": 1520,
+        "ratingAvg": 4.6,
+        "downloads": 1200000,
+        "ratings": [
+            {
+                "name": "1 star",
+                "count": 45
+            },
+            {
+                "name": "2 star",
+                "count": 80
+            },
+            {
+                "name": "3 star",
+                "count": 120
+            },
+            {
+                "name": "4 star",
+                "count": 400
+            },
+            {
+                "name": "5 star",
+                "count": 875
+            }
+        ]
+    },
+    {
+        "image": "https://picsum.photos/200/300?random=2",
+        "title": "TaskPilot",
+        "companyName": "Productify Inc.",
+        "id": 2,
+        "description": "TaskPilot helps you organize daily to-dos, projects, and deadlines in one clean dashboard. Stay productive effortlessly.",
+        "size": 25,
+        "reviews": 980,
+        "ratingAvg": 4.3,
+        "downloads": 860000,
+        "ratings": [
+            {
+                "name": "1 star",
+                "count": 60
+            },
+            {
+                "name": "2 star",
+                "count": 70
+            },
+            {
+                "name": "3 star",
+                "count": 130
+            },
+            {
+                "name": "4 star",
+                "count": 310
+            },
+            {
+                "name": "5 star",
+                "count": 410
+            }
+        ]
+    },
+    {
+        "image": "https://picsum.photos/200/300?random=3",
+        "title": "FitTrack Pro",
+        "companyName": "Wellness Hub",
+        "id": 3,
+        "description": "FitTrack Pro tracks your workouts, calories, and progress to help you achieve your health goals faster with personalized insights.",
+        "size": 58,
+        "reviews": 2460,
+        "ratingAvg": 4.8,
+        "downloads": 3000000,
+        "ratings": [
+            {
+                "name": "1 star",
+                "count": 70
+            },
+            {
+                "name": "2 star",
+                "count": 100
+            },
+            {
+                "name": "3 star",
+                "count": 200
+            },
+            {
+                "name": "4 star",
+                "count": 600
+            },
+            {
+                "name": "5 star",
+                "count": 1490
+            }
+        ]
+    },
+    {
+        "image": "https://picsum.photos/200/300?random=4",
+        "title": "PhotoTune",
+        "companyName": "Lensify Co.",
+        "id": 4,
+        "description": "PhotoTune lets you edit, color-correct, and enhance your photos with AI filters and one-tap beautify tools.",
+        "size": 67,
+        "reviews": 3320,
+        "ratingAvg": 4.5,
+        "downloads": 4500000,
+        "ratings": [
+            {
+                "name": "1 star",
+                "count": 150
+            },
+            {
+                "name": "2 star",
+                "count": 220
+            },
+            {
+                "name": "3 star",
+                "count": 310
+            },
+            {
+                "name": "4 star",
+                "count": 720
+            },
+            {
+                "name": "5 star",
+                "count": 1920
+            }
+        ]
+    },
+    {
+        "image": "https://picsum.photos/200/300?random=5",
+        "title": "CodeCraft",
+        "companyName": "DevMinds",
+        "id": 5,
+        "description": "CodeCraft is a mobile IDE designed for learning and building small coding projects in JavaScript, Python, and C++.",
+        "size": 88,
+        "reviews": 890,
+        "ratingAvg": 4.2,
+        "downloads": 520000,
+        "ratings": [
+            {
+                "name": "1 star",
+                "count": 80
+            },
+            {
+                "name": "2 star",
+                "count": 90
+            },
+            {
+                "name": "3 star",
+                "count": 160
+            },
+            {
+                "name": "4 star",
+                "count": 220
+            },
+            {
+                "name": "5 star",
+                "count": 340
+            }
+        ]
+    },
+    {
+        "image": "https://picsum.photos/200/300?random=6",
+        "title": "TravelMate",
+        "companyName": "Global Routes",
+        "id": 6,
+        "description": "TravelMate helps you plan trips, book hotels, and explore local attractions with personalized travel guides.",
+        "size": 74,
+        "reviews": 1650,
+        "ratingAvg": 4.7,
+        "downloads": 2100000,
+        "ratings": [
+            {
+                "name": "1 star",
+                "count": 60
+            },
+            {
+                "name": "2 star",
+                "count": 100
+            },
+            {
+                "name": "3 star",
+                "count": 180
+            },
+            {
+                "name": "4 star",
+                "count": 410
+            },
+            {
+                "name": "5 star",
+                "count": 900
+            }
+        ]
+    },
+    {
+        "image": "https://picsum.photos/200/300?random=7",
+        "title": "NoteCraft",
+        "companyName": "SoftSync Labs",
+        "id": 7,
+        "description": "NoteCraft is a minimalist note-taking app that syncs across devices and offers markdown support and offline editing.",
+        "size": 19,
+        "reviews": 720,
+        "ratingAvg": 4.1,
+        "downloads": 430000,
+        "ratings": [
+            {
+                "name": "1 star",
+                "count": 50
+            },
+            {
+                "name": "2 star",
+                "count": 60
+            },
+            {
+                "name": "3 star",
+                "count": 120
+            },
+            {
+                "name": "4 star",
+                "count": 210
+            },
+            {
+                "name": "5 star",
+                "count": 280
+            }
+        ]
+    },
+    {
+        "image": "https://picsum.photos/200/300?random=8",
+        "title": "BudgetBuddy",
+        "companyName": "FinPro Systems",
+        "id": 8,
+        "description": "BudgetBuddy helps you track your spending, manage bills, and set savings goals with smart AI recommendations.",
+        "size": 45,
+        "reviews": 1340,
+        "ratingAvg": 4.4,
+        "downloads": 980000,
+        "ratings": [
+            {
+                "name": "1 star",
+                "count": 80
+            },
+            {
+                "name": "2 star",
+                "count": 100
+            },
+            {
+                "name": "3 star",
+                "count": 180
+            },
+            {
+                "name": "4 star",
+                "count": 390
+            },
+            {
+                "name": "5 star",
+                "count": 590
+            }
+        ]
+    },
+    {
+        "image": "https://picsum.photos/200/300?random=9",
+        "title": "GameVerse",
+        "companyName": "PlayForge Studio",
+        "id": 9,
+        "description": "GameVerse is a social platform for gamers to discover, share, and play multiplayer games together online.",
+        "size": 112,
+        "reviews": 5210,
+        "ratingAvg": 4.8,
+        "downloads": 7800000,
+        "ratings": [
+            {
+                "name": "1 star",
+                "count": 230
+            },
+            {
+                "name": "2 star",
+                "count": 320
+            },
+            {
+                "name": "3 star",
+                "count": 410
+            },
+            {
+                "name": "4 star",
+                "count": 1300
+            },
+            {
+                "name": "5 star",
+                "count": 2950
+            }
+        ]
+    },
+    {
+        "image": "https://picsum.photos/200/300?random=10",
+        "title": "EduLearn",
+        "companyName": "SkillUp Academy",
+        "id": 10,
+        "description": "EduLearn offers thousands of interactive courses and quizzes in technology, business, and design for self-paced learning.",
+        "size": 53,
+        "reviews": 2570,
+        "ratingAvg": 4.6,
+        "downloads": 2600000,
+        "ratings": [
+            {
+                "name": "1 star",
+                "count": 100
+            },
+            {
+                "name": "2 star",
+                "count": 150
+            },
+            {
+                "name": "3 star",
+                "count": 270
+            },
+            {
+                "name": "4 star",
+                "count": 650
+            },
+            {
+                "name": "5 star",
+                "count": 1400
+            }
+        ]
+    },
+    {
+        "image": "https://picsum.photos/200/300?random=11",
+        "title": "SoundWave",
+        "companyName": "AudioLabs",
+        "id": 11,
+        "description": "SoundWave brings high-quality music streaming with AI-based song recommendations and offline listening support.",
+        "size": 92,
+        "reviews": 4100,
+        "ratingAvg": 4.7,
+        "downloads": 5200000,
+        "ratings": [
+            {
+                "name": "1 star",
+                "count": 150
+            },
+            {
+                "name": "2 star",
+                "count": 210
+            },
+            {
+                "name": "3 star",
+                "count": 310
+            },
+            {
+                "name": "4 star",
+                "count": 880
+            },
+            {
+                "name": "5 star",
+                "count": 2550
+            }
+        ]
+    },
+    {
+        "image": "https://picsum.photos/200/300?random=12",
+        "title": "CookBook AI",
+        "companyName": "Foodify Ltd.",
+        "id": 12,
+        "description": "CookBook AI suggests recipes based on your ingredients and helps you cook like a pro with step-by-step video guides.",
+        "size": 38,
+        "reviews": 1870,
+        "ratingAvg": 4.3,
+        "downloads": 890000,
+        "ratings": [
+            {
+                "name": "1 star",
+                "count": 90
+            },
+            {
+                "name": "2 star",
+                "count": 110
+            },
+            {
+                "name": "3 star",
+                "count": 190
+            },
+            {
+                "name": "4 star",
+                "count": 510
+            },
+            {
+                "name": "5 star",
+                "count": 970
+            }
+        ]
+    },
+    {
+        "image": "https://picsum.photos/200/300?random=13",
+        "title": "MindSpace",
+        "companyName": "CalmWorks",
+        "id": 13,
+        "description": "MindSpace helps you relax, meditate, and sleep better with mindfulness sessions and soothing soundscapes.",
+        "size": 56,
+        "reviews": 2290,
+        "ratingAvg": 4.9,
+        "downloads": 3400000,
+        "ratings": [
+            {
+                "name": "1 star",
+                "count": 40
+            },
+            {
+                "name": "2 star",
+                "count": 60
+            },
+            {
+                "name": "3 star",
+                "count": 130
+            },
+            {
+                "name": "4 star",
+                "count": 400
+            },
+            {
+                "name": "5 star",
+                "count": 1660
+            }
+        ]
+    },
+    {
+        "image": "https://picsum.photos/200/300?random=14",
+        "title": "RideShareX",
+        "companyName": "UrbanMove",
+        "id": 14,
+        "description": "RideShareX connects drivers and passengers for affordable city rides with real-time tracking and secure payments.",
+        "size": 78,
+        "reviews": 3980,
+        "ratingAvg": 4.5,
+        "downloads": 6700000,
+        "ratings": [
+            {
+                "name": "1 star",
+                "count": 190
+            },
+            {
+                "name": "2 star",
+                "count": 220
+            },
+            {
+                "name": "3 star",
+                "count": 400
+            },
+            {
+                "name": "4 star",
+                "count": 970
+            },
+            {
+                "name": "5 star",
+                "count": 2200
+            }
+        ]
+    },
+    {
+        "image": "https://picsum.photos/200/300?random=15",
+        "title": "BookNest",
+        "companyName": "Readify Apps",
+        "id": 15,
+        "description": "BookNest lets you explore thousands of ebooks and audiobooks, personalize your library, and read offline anywhere.",
+        "size": 49,
+        "reviews": 1720,
+        "ratingAvg": 4.4,
+        "downloads": 1500000,
+        "ratings": [
+            {
+                "name": "1 star",
+                "count": 70
+            },
+            {
+                "name": "2 star",
+                "count": 100
+            },
+            {
+                "name": "3 star",
+                "count": 190
+            },
+            {
+                "name": "4 star",
+                "count": 460
+            },
+            {
+                "name": "5 star",
+                "count": 900
+            }
+        ]
+    },
+    {
+        "image": "https://picsum.photos/200/300?random=16",
+        "title": "ShopSmart",
+        "companyName": "EcomVerse",
+        "id": 16,
+        "description": "ShopSmart gives you access to thousands of online stores, price comparisons, and exclusive deals in one app.",
+        "size": 63,
+        "reviews": 2080,
+        "ratingAvg": 4.2,
+        "downloads": 1900000,
+        "ratings": [
+            {
+                "name": "1 star",
+                "count": 110
+            },
+            {
+                "name": "2 star",
+                "count": 130
+            },
+            {
+                "name": "3 star",
+                "count": 200
+            },
+            {
+                "name": "4 star",
+                "count": 600
+            },
+            {
+                "name": "5 star",
+                "count": 1040
+            }
+        ]
+    },
+    {
+        "image": "https://picsum.photos/200/300?random=17",
+        "title": "CryptoVault",
+        "companyName": "BitSecure Labs",
+        "id": 17,
+        "description": "CryptoVault helps you securely manage your crypto portfolio, view charts, and make safe transactions with ease.",
+        "size": 52,
+        "reviews": 1580,
+        "ratingAvg": 4.6,
+        "downloads": 2300000,
+        "ratings": [
+            {
+                "name": "1 star",
+                "count": 70
+            },
+            {
+                "name": "2 star",
+                "count": 90
+            },
+            {
+                "name": "3 star",
+                "count": 150
+            },
+            {
+                "name": "4 star",
+                "count": 420
+            },
+            {
+                "name": "5 star",
+                "count": 850
+            }
+        ]
+    },
+    {
+        "image": "https://picsum.photos/200/300?random=18",
+        "title": "Langly",
+        "companyName": "EduTech Global",
+        "id": 18,
+        "description": "Langly helps you learn new languages interactively through AI-based lessons, conversations, and quizzes.",
+        "size": 61,
+        "reviews": 1930,
+        "ratingAvg": 4.7,
+        "downloads": 2700000,
+        "ratings": [
+            {
+                "name": "1 star",
+                "count": 60
+            },
+            {
+                "name": "2 star",
+                "count": 90
+            },
+            {
+                "name": "3 star",
+                "count": 140
+            },
+            {
+                "name": "4 star",
+                "count": 490
+            },
+            {
+                "name": "5 star",
+                "count": 1150
+            }
+        ]
+    },
+    {
+        "image": "https://picsum.photos/200/300?random=19",
+        "title": "Weatherly",
+        "companyName": "SkyView",
+        "id": 19,
+        "description": "Weatherly gives accurate hourly forecasts, air quality data, and live radar maps for your location worldwide.",
+        "size": 33,
+        "reviews": 1460,
+        "ratingAvg": 4.5,
+        "downloads": 1800000,
+        "ratings": [
+            {
+                "name": "1 star",
+                "count": 70
+            },
+            {
+                "name": "2 star",
+                "count": 100
+            },
+            {
+                "name": "3 star",
+                "count": 200
+            },
+            {
+                "name": "4 star",
+                "count": 430
+            },
+            {
+                "name": "5 star",
+                "count": 660
+            }
+        ]
+    },
+    {
+        "image": "https://picsum.photos/200/300?random=20",
+        "title": "StreamX",
+        "companyName": "Vision Media",
+        "id": 20,
+        "description": "StreamX is your all-in-one video streaming app with movies, web series, and live TV with no ads interruption.",
+        "size": 98,
+        "reviews": 6750,
+        "ratingAvg": 4.8,
+        "downloads": 9100000,
+        "ratings": [
+            {
+                "name": "1 star",
+                "count": 230
+            },
+            {
+                "name": "2 star",
+                "count": 310
+            },
+            {
+                "name": "3 star",
+                "count": 480
+            },
+            {
+                "name": "4 star",
+                "count": 1450
+            },
+            {
+                "name": "5 star",
+                "count": 4280
+            }
+        ]
+    }
+]
