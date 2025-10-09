@@ -1,9 +1,14 @@
+import { useState } from "react";
 import AppCard from "../components/AppCard/AppCard";
 import useApps from "../hooks/useApps";
 
 
 const Apps = () => {
+    const [search, setSearch] = useState('')
+    console.log(search);
     const { apps } = useApps()
+    const term = search.trim().toLocaleLowerCase()
+    const searchedApps = term ? apps.filter(app => app.title.toLocaleLowerCase().includes(term)) : apps
     return (
         <div className="my-10 md:my-20 container mx-auto">
             <h1 className="text-center text-[2rem] font-bold">Our All Apps</h1>
@@ -25,7 +30,7 @@ const Apps = () => {
                                 <path d="m21 21-4.3-4.3"></path>
                             </g>
                         </svg>
-                        <input type="search" className="grow" placeholder="Search" />
+                        <input onChange={e => setSearch(e.target.value)} value={search} type="search" className="grow" placeholder="Search" />
 
                     </label>
                 </div>
@@ -33,7 +38,7 @@ const Apps = () => {
 
             <div className="my-7 grid grid-cols-1 gap-3 md:grid-cols-2 lg:grid-cols-4 p-4">
                 {
-                    apps.map(app => <AppCard app={app} key={app.id}></AppCard>)
+                    searchedApps.map(app => <AppCard app={app} key={app.id}></AppCard>)
                 }
             </div>
         </div>

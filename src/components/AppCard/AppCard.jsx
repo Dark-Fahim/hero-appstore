@@ -1,11 +1,17 @@
 import { MdOutlineFileDownload } from "react-icons/md";
 import { FaStar } from "react-icons/fa";
+import { useNavigate } from "react-router";
 
 const AppCard = ({ app }) => {
-    const { title, downloads, ratingAvg, image } = app
+    const navigate = useNavigate()
+    const { title, downloads, ratingAvg, image, id } = app;
+    const handleGOTODetails = () => {
+        console.log('object');
+        navigate(`/app/${id}`)
+    }
     return (
 
-        <div className="card bg-base-100 p-4 shadow-sm hover:scale-105 transition ease-in">
+        <div onClick={handleGOTODetails} className="card bg-base-100 p-4 shadow-sm hover:scale-105 transition ease-in">
             <figure className="h-48 overflow-hidden">
                 <img className="w-full object-cover"
                     src={image}
