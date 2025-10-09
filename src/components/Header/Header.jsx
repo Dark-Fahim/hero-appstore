@@ -2,6 +2,7 @@ import React from 'react';
 import { NavLink } from 'react-router';
 import logo from '../../assets/logo.png'
 import { FaGithub } from "react-icons/fa";
+import Loader from '../Loader/Loader';
 
 
 const Header = () => {

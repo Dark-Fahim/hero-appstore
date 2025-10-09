@@ -2,11 +2,15 @@ import { useState } from "react";
 import AppCard from "../components/AppCard/AppCard";
 import useApps from "../hooks/useApps";
 import { Link } from "react-router";
+import Loader from "../components/Loader/Loader";
 
 
 const Apps = () => {
     const [search, setSearch] = useState('')
-    const { apps } = useApps()
+    const { apps, loading } = useApps()
+    if(loading){
+        return <Loader></Loader>
+    }
     const term = search.trim().toLocaleLowerCase()
     const searchedApps = term ? apps.filter(app => app.title.toLocaleLowerCase().includes(term)) : apps
     

@@ -1,11 +1,19 @@
+import { BallTriangle } from "react-loader-spinner";
 
 
 const Loader = () => {
     return (
-        <div>
-            <div className="fixed inset-0 flex items-center justify-center bg-white/70 backdrop-blur-sm z-50">
-                <div className="w-12 h-12 border-4 border-blue-500 border-t-transparent rounded-full animate-spin"></div>
-            </div>
+        <div className="flex justify-center items-center min-h-screen">
+            <BallTriangle
+                height={100}
+                width={100}
+                radius={5}
+                color="#4fa94d"
+                ariaLabel="ball-triangle-loading"
+                wrapperStyle={{}}
+                wrapperClass=""
+                visible={true}
+            />
         </div>
     );
 };

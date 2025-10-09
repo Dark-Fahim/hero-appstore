@@ -1,20 +1,20 @@
-import { Outlet, useNavigation } from "react-router";
+import { Outlet,  } from "react-router";
 import Header from "../../components/Header/Header";
 import Footer from "../../components/Footer/Footer";
 import Loader from "../../components/Loader/Loader";
+import LoadingRoutes from "./LoadingRoutes";
 
 
 const Root = () => {
-    const navigation = useNavigation()
-    const isLoading = navigation.state === 'loading'
     return (
         <div className=" flex flex-col min-h-screen">
             <Header></Header>
-            {
-                isLoading && <Loader></Loader>
-            }
+            
             <div className="">
-                <Outlet></Outlet>
+                
+                <LoadingRoutes>
+                    <Outlet></Outlet>
+                </LoadingRoutes>
             </div>
             <Footer></Footer>
         </div>

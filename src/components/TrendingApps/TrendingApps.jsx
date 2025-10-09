@@ -1,10 +1,14 @@
 import { NavLink } from "react-router";
 import useApps from "../../hooks/useApps";
 import AppCard from "../AppCard/AppCard";
+import Loader from "../Loader/Loader";
 
 
 const TrendingApps = () => {
-    const {apps} = useApps()
+    const {apps, loading} = useApps()
+    if(loading){
+        return <Loader></Loader>
+    }
 
     const trendingApps = apps.slice(0,8)
 
