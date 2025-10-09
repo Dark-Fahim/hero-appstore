@@ -1,28 +1,76 @@
 import { useParams } from "react-router";
 import useApps from "../../hooks/useApps";
+import { MdOutlineFileDownload } from "react-icons/md";
+import { FaStar } from "react-icons/fa";
+import { AiFillLike } from "react-icons/ai";
+import {
+    BarChart,
+    Bar,
+    XAxis,
+    YAxis,
+    CartesianGrid,
+    Tooltip,
+    ResponsiveContainer,
+} from "recharts";
+import RatingChart from "../RatingChart/RatingChart";
+
 
 
 const AppsDetails = () => {
-    const {appId} = useParams()
+    const { appId } = useParams()
     console.log(appId);
-    const {apps, loading} = useApps()
-    const detailApp = apps.find(app =>parseInt(app.id) === parseInt(appId))
-    if(loading){
+    const { apps, loading } = useApps()
+    const detailApp = apps.find(app => parseInt(app.id) === parseInt(appId))
+    if (loading) {
         return <p>Loading......</p>
     }
-    const {image, title, companyName} = detailApp
-    console.log(image);
-    console.log(detailApp);
+    const { image, title, companyName, size, reviews, ratingAvg, downloads, ratings, description } = detailApp
+    console.log(ratings);
+
     return (
-        <div className="container mx-auto">
-            <div>
-                <img src={image} alt="" />
-                <div>
-                    <h1 className="text-2xl font-bold">{detailApp.title}</h1>
-                    <p>Developed by: <span className="primary-color">{detailApp.companyName}</span></p>
+        <div className="container mx-auto my-10">
+            <div className="flex md:flex-row flex-col gap-10 border-gray-400 border-b p-7">
+                <div className="w-1/3 overflow-hidden h-80">
+                    <img className="w-full object-cover" src={image} alt="" />
                 </div>
+                <div className="md:w-2/3 flex flex-col">
+                    <div className="border-b w-full pb-7 border-gray-400">
+                        <h1 className="text-2xl font-bold">{title}</h1>
+                        <p>Developed by: <span className="primary-color">{companyName}</span></p>
+                    </div>
+                    <div className="my-5 flex gap-8 flex-1">
+                        <div>
+                            <MdOutlineFileDownload className="text-[40px] text-[#00D390]" />
+                            <p><small>Downloads</small></p>
+                            <h3 className="text-2xl font-bold">{downloads}</h3>
+                        </div>
+                        <div>
+                            <FaStar className="text-[40px] text-[#FF8811]" />
+                            <p><small>Rating Average</small></p>
+                            <h3 className="text-2xl font-bold">{ratingAvg}</h3>
+                        </div>
+                        <div>
+                            <AiFillLike className="text-[40px] text-[#632EE3]" />
+                            <p><small>Total Reviews</small></p>
+                            <h3 className="text-2xl font-bold">{reviews}</h3>
+                        </div>
+                    </div>
+                    <div>
+                        <button className="btn text-white bg-[#00D390]">Install Now ({size} MB)</button>
+                    </div>
+                </div>
+                
             </div>
-            
+
+            <div className="py-7 border-gray-400 border-b">
+                <RatingChart ratings={ratings}/>
+            </div>
+
+            <div>
+                <h2 className="font-bold text-2xl my-5">Description</h2>
+                <p className="text-[#627382]">{description}</p>
+            </div>
+
         </div>
     );
 };
