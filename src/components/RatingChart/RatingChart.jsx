@@ -19,7 +19,7 @@ const RatingChart = ({ratings}) => {
         <BarChart
           layout="vertical"
           data={[...(ratings || [])].reverse()}
-          margin={{ top: 10, right: 40, left: 80, bottom: 0 }}
+          margin={{ top: 10, right: 40, left: 10, bottom: 10 }}
         >
           <CartesianGrid strokeDasharray="3 3" />
           <XAxis type="number" />
