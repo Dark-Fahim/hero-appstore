@@ -13,8 +13,8 @@ const Banner = () => {
                     At HERO STORE, we craft innovative apps designed to make everyday life simpler, smarter, and more exciting.Our goal is to turn your ideas into digital experiences that truly make an impact.
                 </p>
                 <div className="flex justify-center gap-5 mt-5">
-                    <a className="btn btn-outline"><FaGooglePlay></FaGooglePlay> Goggle Play</a>
-                    <a className="btn btn-outline"><FaGooglePlay></FaGooglePlay> App Store</a>
+                    <a href="https://play.google.com/" target="_blank" className="btn btn-outline"><FaGooglePlay></FaGooglePlay> Goggle Play</a>
+                    <a href="https://www.apple.com/app-store/" target="_blank" className="btn btn-outline"><FaGooglePlay></FaGooglePlay> App Store</a>
                 </div>
             </div>
             <div className="flex w-full flex-col justify-center items-center">

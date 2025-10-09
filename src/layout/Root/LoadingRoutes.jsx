@@ -11,11 +11,11 @@ const LoadingRoutes = ({ children }) => {
 
     useEffect(() => {
         setLoading(true);
-        const timer = setTimeout(() => {
+        const loadingTime = setTimeout(() => {
             setLoading(false);
         }, 500);
 
-        return () => clearTimeout(timer);
+        return () => clearTimeout(loadingTime);
     }, [location]);
     return (
         <>
