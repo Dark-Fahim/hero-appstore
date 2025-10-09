@@ -4,8 +4,8 @@ import { FaStar } from "react-icons/fa";
 const InstallAppCard = ({ app, handleUninstall }) => {
     const { title, ratingAvg, downloads, size, image } = app
     return (
-        <div className="my-5 shadow-lg p-4 rounded-lg flex justify-between items-center">
-            <div className="flex gap-6">
+        <div className="my-5 shadow-lg p-4 w-full rounded-lg flex flex-wrap justify-between items-center">
+            <div className="flex gap-6 flex-col md:flex-row">
                 <div className="h-20 w-20 overflow-hidden">
                     <img className="w-full object-cover rounded-sm" src={image} alt="" />
                 </div>

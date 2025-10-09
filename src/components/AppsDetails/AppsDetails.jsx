@@ -7,6 +7,8 @@ import { AiFillLike } from "react-icons/ai";
 import RatingChart from "../RatingChart/RatingChart";
 import { getInstalledApps, setInstalledToLS } from "../../utilities/localStorage";
 import NoAppFound from "../NoAppFound/NoAppFound";
+import Loader from "../Loader/Loader";
+import toast, { Toaster } from 'react-hot-toast';
 
 const AppsDetails = () => {
   const { appId } = useParams();
@@ -25,7 +27,7 @@ const AppsDetails = () => {
   }, [detailApp]);
 
   if (loading) {
-    return <p>Loading......</p>;
+    return <Loader></Loader>;
   }
 
   if (!detailApp) {
@@ -45,6 +47,11 @@ const AppsDetails = () => {
   } = detailApp;
 
   const handleInstall = () => {
+    if(installed){
+        toast.error("Already installed")
+        return
+    }
+    toast.success('Installed Successfully')
     setInstalledToLS(detailApp);
     setInstalled(true); 
   };
@@ -89,12 +96,13 @@ const AppsDetails = () => {
             <button
               onClick={handleInstall}
               className="btn text-white bg-[#00D390]"
-              disabled={installed}
+              
             >
               {installed
                 ? "Installed"
                 : `Install Now (${size} MB)`}
             </button>
+            <Toaster />
           </div>
         </div>
       </div>
