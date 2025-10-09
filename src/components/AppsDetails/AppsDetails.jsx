@@ -6,6 +6,7 @@ import { FaStar } from "react-icons/fa";
 import { AiFillLike } from "react-icons/ai";
 import RatingChart from "../RatingChart/RatingChart";
 import { getInstalledApps, setInstalledToLS } from "../../utilities/localStorage";
+import NoAppFound from "../NoAppFound/NoAppFound";
 
 const AppsDetails = () => {
   const { appId } = useParams();
@@ -28,7 +29,7 @@ const AppsDetails = () => {
   }
 
   if (!detailApp) {
-    return <p>App not found</p>;
+    return <NoAppFound/>
   }
 
   const {

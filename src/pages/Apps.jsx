@@ -1,6 +1,7 @@
 import { useState } from "react";
 import AppCard from "../components/AppCard/AppCard";
 import useApps from "../hooks/useApps";
+import { Link } from "react-router";
 
 
 const Apps = () => {
@@ -8,6 +9,7 @@ const Apps = () => {
     const { apps } = useApps()
     const term = search.trim().toLocaleLowerCase()
     const searchedApps = term ? apps.filter(app => app.title.toLocaleLowerCase().includes(term)) : apps
+    
     return (
         <div className="my-10 md:my-20 container mx-auto">
             <h1 className="text-center text-[2rem] font-bold">Our All Apps</h1>
@@ -37,7 +39,10 @@ const Apps = () => {
 
             <div className="my-7 grid grid-cols-1 gap-3 md:grid-cols-2 lg:grid-cols-4 p-4">
                 {
-                    searchedApps.map(app => <AppCard app={app} key={app.id}></AppCard>)
+                    searchedApps.length > 0 ? searchedApps.map(app => <AppCard app={app} key={app.id}></AppCard>) : <div className="col-span-7 py-5 flex flex-col items-center justify-center">
+                        <h2 className="text-2xl text-center my-5 font-bold">No Apps Found </h2>
+                        <button onClick={() => setSearch('')} className="btn btn-outline">Show All Apps</button>
+                    </div>
                 }
             </div>
         </div>
