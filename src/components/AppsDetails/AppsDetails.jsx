@@ -49,7 +49,7 @@ const AppsDetails = () => {
   };
 
   return (
-    <div className="container mx-auto my-10">
+    <div className="container mx-auto my-10 p-4 md:p-8">
       <div className="flex md:flex-row flex-col gap-10 border-gray-400 border-b p-7">
         <div className="md:w-1/3 overflow-hidden h-80">
           <img className="w-full object-cover" src={image} alt={title} />

@@ -1,5 +1,5 @@
 import React, { useEffect, useState } from 'react';
-import { getInstalledApps } from '../utilities/localStorage';
+import { getInstalledApps, removeAppFromLS } from '../utilities/localStorage';
 import InstallAppCard from '../components/InstallAppCard/InstallAppCard';
 
 
@@ -7,7 +7,6 @@ const Installation = () => {
     const [installedApps, setInstalledApps] = useState([])
     const [sort, setSort] = useState('')
     useEffect(() => {
-        
         const getInstalledAppsFromLS = getInstalledApps()
         if(sort === 'size-des'){
             setInstalledApps(getInstalledAppsFromLS.sort((a, b) => b.size-a.size))
@@ -19,6 +18,12 @@ const Installation = () => {
         }
         setInstalledApps(getInstalledAppsFromLS)
     }, [sort])
+
+    const handleUninstall = app => {
+        removeAppFromLS(app)
+        const getInstalledAppsFromLS = getInstalledApps()
+        setInstalledApps(getInstalledAppsFromLS);
+    }
 
 
 
@@ -45,7 +50,7 @@ const Installation = () => {
 
             <div>
                 {
-                    installedApps.map(app => <InstallAppCard app={app} key={app.id}></InstallAppCard>)
+                    installedApps.map(app => <InstallAppCard handleUninstall={handleUninstall} app={app} key={app.id}></InstallAppCard>)
                 }
             </div>
 

@@ -16,8 +16,14 @@ const setInstalledToLS = app => {
     }
     let updatedList = [...appList, app]
     localStorage.setItem('installed', JSON.stringify(updatedList))
-} 
+}
+
+const removeAppFromLS = app => {
+    const appList = getInstalledApps()
+    const remaining = appList.filter(a => a.id !== app.id)
+    localStorage.setItem('installed', JSON.stringify(remaining))
+}
 
 
 
-export {getInstalledApps, setInstalledToLS}
+export {getInstalledApps, setInstalledToLS, removeAppFromLS}

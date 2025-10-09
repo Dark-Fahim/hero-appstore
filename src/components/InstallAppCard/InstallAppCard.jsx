@@ -1,7 +1,7 @@
 import { MdOutlineFileDownload } from "react-icons/md";
 import { FaStar } from "react-icons/fa";
 
-const InstallAppCard = ({ app }) => {
+const InstallAppCard = ({ app, handleUninstall }) => {
     const { title, ratingAvg, downloads, size, image } = app
     return (
         <div className="my-5 shadow-lg p-4 rounded-lg flex justify-between items-center">
@@ -31,7 +31,7 @@ const InstallAppCard = ({ app }) => {
                 </div>
             </div>
             <div>
-                <button className="btn text-white bg-[#00D390]">Uninstall</button>
+                <button onClick={() => handleUninstall(app)} className="btn text-white bg-[#00D390]">Uninstall</button>
             </div>
         </div>
     );

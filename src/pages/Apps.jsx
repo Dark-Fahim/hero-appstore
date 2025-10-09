@@ -5,7 +5,6 @@ import useApps from "../hooks/useApps";
 
 const Apps = () => {
     const [search, setSearch] = useState('')
-    console.log(search);
     const { apps } = useApps()
     const term = search.trim().toLocaleLowerCase()
     const searchedApps = term ? apps.filter(app => app.title.toLocaleLowerCase().includes(term)) : apps
