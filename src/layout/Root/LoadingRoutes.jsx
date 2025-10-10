@@ -19,8 +19,11 @@ const LoadingRoutes = ({ children }) => {
     }, [location]);
     return (
         <>
-            {loading && <Loader />}
-            {children}
+            {loading ?
+                <Loader /> :
+                children 
+            }
+
         </>
     );
 };

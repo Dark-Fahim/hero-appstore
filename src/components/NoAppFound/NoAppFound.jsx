@@ -12,7 +12,7 @@ const NoAppFound = () => {
                 <div className='my-5 space-y-3 text-center'>
                     <h1 className='text-2xl font-bold text-[#001931]'>OPPS!! APP NOT FOUND</h1>
                     <p className='text-[#627382]'>The App you are requesting is not found on our system.  please try another apps</p>
-                    <button className="btn"><Link to={-1}>Go Back</Link></button>
+                    <button className="btn"><Link to={'/apps'}>Go Back</Link></button>
                 </div>
             </div>
             

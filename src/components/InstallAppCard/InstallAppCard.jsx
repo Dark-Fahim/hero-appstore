@@ -1,6 +1,7 @@
 import { MdOutlineFileDownload } from "react-icons/md";
 import { FaStar } from "react-icons/fa";
 
+
 const InstallAppCard = ({ app, handleUninstall }) => {
     const { title, ratingAvg, downloads, size, image } = app
     return (

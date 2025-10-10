@@ -7,7 +7,7 @@ const AppCard = ({ app }) => {
     const { title, downloads, ratingAvg, image, id } = app;
     const handleGOTODetails = () => {
         console.log('object');
-        navigate(`/app/${id}`)
+        navigate(`/apps/${id}`)
     }
     return (
 

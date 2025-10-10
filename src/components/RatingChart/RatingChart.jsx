@@ -19,9 +19,10 @@ const RatingChart = ({ratings}) => {
         <BarChart
           layout="vertical"
           data={[...(ratings || [])].reverse()}
+          barSize={20}
           margin={{ top: 10, right: 40, left: 10, bottom: 10 }}
         >
-          <CartesianGrid strokeDasharray="3 3" />
+          <CartesianGrid strokeDasharray="1 1" />
           <XAxis type="number" />
           <YAxis dataKey="name" type="category" />
           <Tooltip />

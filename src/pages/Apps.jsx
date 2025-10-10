@@ -20,11 +20,11 @@ const Apps = () => {
         }
 
         setSearchLoading(true);
-        const timer = setTimeout(() => {
+        const searchLoadingT = setTimeout(() => {
             setSearchLoading(false);
-        }, 500); // delay
+        }, 500); 
 
-        return () => clearTimeout(timer);
+        return () => clearTimeout(searchLoadingT);
     }, [search]);
 
 

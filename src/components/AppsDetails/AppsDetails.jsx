@@ -34,17 +34,7 @@ const AppsDetails = () => {
     return <NoAppFound/>
   }
 
-  const {
-    image,
-    title,
-    companyName,
-    size,
-    reviews,
-    ratingAvg,
-    downloads,
-    ratings,
-    description,
-  } = detailApp;
+  const {image, title, companyName, size, reviews, ratingAvg, downloads, ratings, description}=detailApp;
 
   const handleInstall = () => {
     if(installed){

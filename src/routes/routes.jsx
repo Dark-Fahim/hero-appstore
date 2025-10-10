@@ -28,15 +28,13 @@ const router = createBrowserRouter([
                 Component: Installation
             },
             {
-                path: '/app/:appId',
+                path: '/apps/:appId',
+                errorElement: <NoAppFound/>,
                 Component: AppsDetails
             }
         ]
     },
-    {
-        path: '/apps/*',
-        Component: NoAppFound
-    }
+    
 ]);
 
 export default router
